@@ -1,0 +1,17 @@
+# Executáveis gerados com go build
+*.exe
+*.out
+/hello
+/tarefas
+/01_intro/01_intro
+
+# Dados gerados pelo projeto final
+tarefas.json
+
+# Testes / cobertura
+*.test
+coverage.out
+
+# Sistema / editor
+.DS_Store
+.idea/

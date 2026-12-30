@@ -1,0 +1,28 @@
+{
+  // Corretor ortográfico: português do Brasil + inglês (para o código)
+  "cSpell.language": "pt-BR,en",
+  "cSpell.enabledFileTypes": {
+    "markdown": true,
+    "go": true
+  },
+  // Palavras técnicas e nomes usados no curso que não estão no dicionário
+  "cSpell.words": [
+    "aulagolang", "goroutine", "goroutines", "golang", "gofmt", "iota",
+    "Println", "Printf", "Sprintf", "Fprintln", "Errorf", "Fatalf", "Itoa", "Atoi",
+    "strconv", "nums", "struct", "structs", "stdout", "Stderr", "Unmarshal",
+    "MarshalIndent", "omitempty", "errgroup", "PathValue", "ServeMux", "RWMutex",
+    "RLock", "Mkdir", "MkdirAll", "MkdirTemp", "RemoveAll", "TempDir", "Stringer",
+    "Fibonacci", "slicing", "pgx", "slog", "uuid", "Deadlock", "deadlock",
+    "matematica", "calculadora", "tarefas", "Concluida", "ProxID", "proxID",
+    "aula15", "FieldsSeq", "Seq", "pkill", "curl"
+  ],
+  "cSpell.ignorePaths": ["go.mod", "go.sum", ".vscode/**"],
+
+  // Go: formata e organiza imports ao salvar
+  "[go]": {
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit"
+    }
+  }
+}
